@@ -1,8 +1,12 @@
-# Available API routes
+# Web app
+https://ohs.otonokizaka.moe/
+
+# API
+## Available API routes
 
 - `/graphql`
 - `/create-user`
 - `/get-token`
 
-# Instructor Service
+## Instructor Service
 https://ohs.otonokizaka.moe/instructor-api
