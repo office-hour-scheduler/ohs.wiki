@@ -2,7 +2,7 @@
 https://ohs.otonokizaka.moe/
 
 # API
-## Available API routes
+## Available API end points
 
 - `/graphql`
 - `/create-user`
